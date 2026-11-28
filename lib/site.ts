@@ -3,8 +3,8 @@ import type { Dict } from "./i18n/dictionaries";
 /** Незмінні дані. Тексти, що залежать від мови (назва, гасло, адреса), — у словниках t.site. */
 export const site = {
   shortName: "УДГ",
-  // контакти — з довідки організації (документ «UA Diaspora in Greece», жовтень 2026)
-  email: "ukrdiasporagr@gmail.com",
+  // контакти: e-mail на домені (Zoho), замінено 28.11.2026 замість ukrdiasporagr@gmail.com
+  email: "office@ukrainianingreece.gr",
   // основний телефон — за правкою клієнта 22.10.2026
   phone: "+30 697 653 3390",
   /** Офіс / Інформаційний центр, вул. Ферон 4 */

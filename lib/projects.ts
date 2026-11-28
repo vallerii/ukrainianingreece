@@ -402,7 +402,7 @@ export const satellites: Satellite[] = [
     ],
     contacts: {
       phone: "+30 697 653 3390",
-      email: "ukrdiasporagr@gmail.com",
+      email: "office@ukrainianingreece.gr",
       address: "Feron 4, 104 34 Афіни",
       socials: [
         {
@@ -446,7 +446,7 @@ export const satellites: Satellite[] = [
               "Адреса: вул. Ферон 4, 104 34 Афіни (район площі Вікторія).",
               "Години роботи: 10:00–17:00.",
               "Телефони: +30 697 653 3390, +30 210 821 9950.",
-              "E-mail: ukrdiasporagr@gmail.com.",
+              "E-mail: office@ukrainianingreece.gr.",
             ],
           },
           {
